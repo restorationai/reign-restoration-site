@@ -38,6 +38,14 @@ Insurance coordination is handled only when you have signed a work-authorization
 
 We do not sell, rent, or trade your personal information. The only circumstances under which we share your data are: (1) with your insurance carrier or adjuster, when you have authorized us to do so; (2) with subcontractors or trade partners performing work on your property, limited to what they need to complete the job; or (3) when required by law or a valid legal process.
 
+## Text Messaging and Mobile Information
+
+Reign Restoration sends text messages to people who give us their mobile number on our website forms or who ask us to contact them. We text you about your request: appointment scheduling and reminders, technician arrival times, job updates, and service follow-up after the job, such as a request to review our work.
+
+By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to receive text messages from Reign Restoration. Consent to receive texts is not a condition of any purchase. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help, or call us at (214) 304-0621. Full texting terms are in our [Terms of Service](/terms/).
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. Reign Restoration collects your mobile number and your text opt-in consent (including when and how you gave it) only to send the messages you agreed to receive and to honor opt-out requests.
+
 ## Data Retention
 
 We retain job records, including contact information, scope documents, and insurance correspondence, for a minimum of five years to satisfy Texas contractor recordkeeping requirements and to support any warranty or follow-up service needs. Analytics data is retained in aggregated form and does not contain personally identifiable information.
