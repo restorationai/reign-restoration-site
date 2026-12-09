@@ -2,7 +2,7 @@
 archetype: "about"
 title: "About Reign Restoration | Royse City Restoration Company"
 h1: "About Reign Restoration"
-meta_description: "Reign Restoration has served Royse City since . Meet our IICRC-certified restoration team. Licensed, insured, locally owned."
+meta_description: "Reign Restoration serves Royse City. Meet our IICRC-certified restoration team. Licensed, insured, locally owned."
 primary_keyword: "reign restoration royse city"
 secondary_keywords: ["local restoration company", "iicrc certified restoration", "licensed restoration contractor"]
 search_intent: "navigational_trust"
