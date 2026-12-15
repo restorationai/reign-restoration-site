@@ -243,6 +243,10 @@
   "modified": "2026-12-06",
   "published": "2026-08-05"
  },
+ "/service-areas/allen-tx/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
+ },
  "/service-areas/allen-tx/fire-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
@@ -255,6 +259,10 @@
   "modified": "2026-12-06",
   "published": "2026-08-05"
  },
+ "/service-areas/allen-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/allen-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
@@ -262,6 +270,22 @@
  "/service-areas/allen-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
+ },
+ "/service-areas/anna-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/anna-tx/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/anna-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/anna-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/caddo-mills-tx/": {
   "modified": "2026-12-06",
@@ -271,9 +295,53 @@
   "modified": "2026-12-06",
   "published": "2026-09-20"
  },
+ "/service-areas/caddo-mills-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/caddo-mills-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
+ },
+ "/service-areas/cedar-hill-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/cedar-hill-tx/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/cedar-hill-tx/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/cedar-hill-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/cedar-hill-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/celina-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/celina-tx/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/celina-tx/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/celina-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/celina-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/dallas-tx/": {
   "modified": "2026-12-06",
@@ -303,6 +371,18 @@
   "modified": "2026-12-06",
   "published": "2026-09-23"
  },
+ "/service-areas/dallas-tx/reconstruction/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
+ },
+ "/service-areas/dallas-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
+ "/service-areas/dallas-tx/smoke-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
+ },
  "/service-areas/dallas-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
@@ -311,6 +391,22 @@
   "modified": "2026-12-06",
   "published": "2026-08-05"
  },
+ "/service-areas/desoto-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/desoto-tx/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/desoto-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/desoto-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/farmersville-tx/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
@@ -318,6 +414,10 @@
  "/service-areas/farmersville-tx/general-contracting/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
+ },
+ "/service-areas/farmersville-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/farmersville-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
@@ -343,6 +443,10 @@
   "modified": "2026-12-06",
   "published": "2026-08-03"
  },
+ "/service-areas/fate-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/fate-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-03"
@@ -359,6 +463,10 @@
   "modified": "2026-12-06",
   "published": "2026-08-05"
  },
+ "/service-areas/frisco-tx/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
+ },
  "/service-areas/frisco-tx/fire-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
@@ -370,6 +478,14 @@
  "/service-areas/frisco-tx/mold-remediation/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
+ },
+ "/service-areas/frisco-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
+ "/service-areas/frisco-tx/smoke-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
  },
  "/service-areas/frisco-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
@@ -387,6 +503,10 @@
   "modified": "2026-12-06",
   "published": "2026-08-03"
  },
+ "/service-areas/garland-tx/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
+ },
  "/service-areas/garland-tx/fire-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-03"
@@ -399,6 +519,14 @@
   "modified": "2026-12-06",
   "published": "2026-08-03"
  },
+ "/service-areas/garland-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
+ "/service-areas/garland-tx/smoke-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
+ },
  "/service-areas/garland-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-03"
@@ -406,6 +534,46 @@
  "/service-areas/garland-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-03"
+ },
+ "/service-areas/grand-prairie-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/grand-prairie-tx/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/grand-prairie-tx/fire-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/grand-prairie-tx/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/grand-prairie-tx/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/grand-prairie-tx/reconstruction/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/grand-prairie-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/grand-prairie-tx/smoke-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/grand-prairie-tx/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/grand-prairie-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/greenville-tx/": {
   "modified": "2026-12-06",
@@ -427,6 +595,14 @@
   "modified": "2026-12-06",
   "published": "2026-08-03"
  },
+ "/service-areas/greenville-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
+ "/service-areas/greenville-tx/smoke-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
+ },
  "/service-areas/greenville-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-03"
@@ -442,6 +618,10 @@
  "/service-areas/heath-tx/general-contracting/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
+ },
+ "/service-areas/heath-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/heath-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
@@ -467,6 +647,10 @@
   "modified": "2026-12-06",
   "published": "2026-08-05"
  },
+ "/service-areas/highland-park-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/highland-park-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
@@ -474,6 +658,38 @@
  "/service-areas/highland-park-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
+ },
+ "/service-areas/irving-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/irving-tx/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/irving-tx/fire-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/irving-tx/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/irving-tx/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/irving-tx/reconstruction/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/irving-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/irving-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/josephine-tx/": {
   "modified": "2026-12-06",
@@ -483,9 +699,29 @@
   "modified": "2026-12-06",
   "published": "2026-09-20"
  },
+ "/service-areas/josephine-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/josephine-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
+ },
+ "/service-areas/lancaster-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lancaster-tx/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lancaster-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lancaster-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/lavon-tx/": {
   "modified": "2026-12-06",
@@ -498,6 +734,10 @@
  "/service-areas/lavon-tx/mold-remediation/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
+ },
+ "/service-areas/lavon-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/lavon-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
@@ -515,6 +755,10 @@
   "modified": "2026-12-06",
   "published": "2026-09-21"
  },
+ "/service-areas/lucas-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/lucas-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-09-21"
@@ -527,6 +771,10 @@
   "modified": "2026-12-06",
   "published": "2026-08-05"
  },
+ "/service-areas/mckinney-tx/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
+ },
  "/service-areas/mckinney-tx/fire-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
@@ -538,6 +786,14 @@
  "/service-areas/mckinney-tx/mold-remediation/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
+ },
+ "/service-areas/mckinney-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
+ "/service-areas/mckinney-tx/smoke-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
  },
  "/service-areas/mckinney-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
@@ -554,6 +810,10 @@
  "/service-areas/mclendon-chisholm-tx/general-contracting/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
+ },
+ "/service-areas/mclendon-chisholm-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/mclendon-chisholm-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
@@ -579,6 +839,10 @@
   "modified": "2026-12-06",
   "published": "2026-08-03"
  },
+ "/service-areas/mesquite-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/mesquite-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-03"
@@ -603,6 +867,10 @@
   "modified": "2026-12-06",
   "published": "2026-09-21"
  },
+ "/service-areas/murphy-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/murphy-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-09-21"
@@ -623,6 +891,10 @@
   "modified": "2026-12-06",
   "published": "2026-09-20"
  },
+ "/service-areas/nevada-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/nevada-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
@@ -635,6 +907,10 @@
   "modified": "2026-12-06",
   "published": "2026-08-05"
  },
+ "/service-areas/plano-tx/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
+ },
  "/service-areas/plano-tx/fire-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
@@ -646,6 +922,22 @@
  "/service-areas/plano-tx/mold-remediation/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
+ },
+ "/service-areas/plano-tx/odor-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
+ "/service-areas/plano-tx/reconstruction/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
+ },
+ "/service-areas/plano-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
+ "/service-areas/plano-tx/smoke-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
  },
  "/service-areas/plano-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
@@ -663,9 +955,33 @@
   "modified": "2026-12-06",
   "published": "2026-09-20"
  },
+ "/service-areas/poetry-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/poetry-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
+ },
+ "/service-areas/prosper-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/prosper-tx/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/prosper-tx/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/prosper-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/prosper-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/richardson-tx/": {
   "modified": "2026-12-06",
@@ -674,6 +990,10 @@
  "/service-areas/richardson-tx/contents-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
+ },
+ "/service-areas/richardson-tx/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
  },
  "/service-areas/richardson-tx/fire-damage-restoration/": {
   "modified": "2026-12-06",
@@ -686,6 +1006,10 @@
  "/service-areas/richardson-tx/mold-remediation/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
+ },
+ "/service-areas/richardson-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/richardson-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
@@ -703,6 +1027,10 @@
   "modified": "2026-12-06",
   "published": "2026-08-03"
  },
+ "/service-areas/rockwall-tx/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
+ },
  "/service-areas/rockwall-tx/fire-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-03"
@@ -714,6 +1042,14 @@
  "/service-areas/rockwall-tx/mold-remediation/": {
   "modified": "2026-12-06",
   "published": "2026-08-03"
+ },
+ "/service-areas/rockwall-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
+ "/service-areas/rockwall-tx/smoke-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
  },
  "/service-areas/rockwall-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
@@ -743,6 +1079,10 @@
   "modified": "2026-12-06",
   "published": "2026-08-03"
  },
+ "/service-areas/rowlett-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/rowlett-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-03"
@@ -766,6 +1106,10 @@
  "/service-areas/sachse-tx/mold-remediation/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
+ },
+ "/service-areas/sachse-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/sachse-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
@@ -791,6 +1135,10 @@
   "modified": "2026-12-06",
   "published": "2026-08-03"
  },
+ "/service-areas/terrell-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/terrell-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-08-03"
@@ -806,6 +1154,10 @@
  "/service-areas/union-valley-tx/general-contracting/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
+ },
+ "/service-areas/union-valley-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/union-valley-tx/water-damage-restoration/": {
   "modified": "2026-12-06",
@@ -830,6 +1182,10 @@
  "/service-areas/university-park-tx/mold-remediation/": {
   "modified": "2026-12-06",
   "published": "2026-08-05"
+ },
+ "/service-areas/university-park-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/university-park-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
@@ -858,6 +1214,10 @@
  "/service-areas/wylie-tx/mold-remediation/": {
   "modified": "2026-12-06",
   "published": "2026-08-03"
+ },
+ "/service-areas/wylie-tx/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/wylie-tx/storm-damage-restoration/": {
   "modified": "2026-12-06",
