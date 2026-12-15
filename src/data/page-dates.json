@@ -1,6 +1,6 @@
 {
  "/": {
-  "modified": "2026-12-09",
+  "modified": "2026-12-15",
   "published": "2026-08-03"
  },
  "/about/": {
@@ -26,6 +26,10 @@
  "/blog/best-fire-damage-restoration-company-in-rockwall-tx/": {
   "modified": "2026-12-04",
   "published": "2026-12-04"
+ },
+ "/blog/best-fire-damage-restoration-company-royse-city-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/blog/best-general-contractor-insurance-claims-royse-city-tx/": {
   "modified": "2026-10-28",
@@ -868,7 +872,7 @@
   "published": "2026-08-03"
  },
  "/services/basement-flooding-cleanup/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-14",
   "published": "2026-09-30"
  },
  "/services/burst-pipe-repair/": {
@@ -888,7 +892,7 @@
   "published": "2026-08-03"
  },
  "/services/emergency-water-removal/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-14",
   "published": "2026-09-30"
  },
  "/services/fire-damage-restoration/": {
@@ -896,7 +900,7 @@
   "published": "2026-08-03"
  },
  "/services/flood-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-14",
   "published": "2026-09-30"
  },
  "/services/general-contracting/": {
@@ -908,7 +912,7 @@
   "published": "2026-09-30"
  },
  "/services/large-loss-response/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-14",
   "published": "2026-09-30"
  },
  "/services/mold-inspection-testing/": {
