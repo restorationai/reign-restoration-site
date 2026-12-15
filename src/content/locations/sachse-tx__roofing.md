@@ -1,0 +1,24 @@
+---
+archetype: "service-area-service"
+title: "Roofing Installation and Replacement in Sachse, TX | Reign Restoration"
+h1: "Roofing Installation and Replacement in Sachse"
+meta_description: "Roofing installation and replacement in Sachse, TX. IICRC-certified, insurance billing accepted. Call (214) 304-0621."
+primary_keyword: "roofing installation and replacement sachse"
+secondary_keywords: ["roofing contractor", "roof replacement", "new roof installation", "residential roofing", "roof repair"]
+search_intent: "local_commercial"
+priority: 7.0
+plan_hash: "67f2cb3bd50e36c4"
+generated_at: "2026-12-15T16:51:24.660735+00:00"
+manual_override: false
+internal_links: ["/services/roofing/", "/service-areas/sachse-tx/", "/service-areas/sachse-tx/mold-remediation/", "/service-areas/sachse-tx/water-damage-restoration/", "/service-areas/allen-tx/roofing/", "/service-areas/anna-tx/roofing/", "/contact/"]
+breadcrumb: [{"name": "Home", "url": "/"}, {"name": "Service Areas", "url": "/service-areas/"}, {"name": "Sachse", "url": "/service-areas/sachse-tx/"}, {"name": "Roofing Installation and Replacement"}]
+faq: []
+area_slug: "sachse-tx"
+service_slug: "roofing"
+city: "Sachse"
+state: "TX"
+service_display: "Roofing Installation and Replacement"
+---
+<!-- Page body not yet generated. Run `build_site.py render --slug reign-restoration` to populate. The frontmatter above is the source-of-truth metadata from the plan. -->
+
+Placeholder content for Roofing Installation and Replacement in Sachse.
