@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "c105cca9aee3ab167ed6f84e45f23d1eab39b1deb493506a12b36821e4f9c84f",
+  "subject": "two branded Reign Restoration vans",
+  "box": [
+    0.1042,
+    0.28,
+    1.0,
+    0.79
+  ],
+  "fits": true,
+  "whole": true,
+  "aspect": 1.35,
+  "rect": [
+    339,
+    0,
+    1376,
+    768
+  ],
+  "keep_top": 0.8
+}
